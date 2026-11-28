@@ -46,6 +46,8 @@ bindkey '^k' fzf-history-widget
 #bindkey '^h' clear-screen
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+# esc c opens fzf but indexes everything at root, unbind it until you figure something else out
+bindkey -r '\ec'
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
@@ -64,3 +66,9 @@ unset __conda_setup
 
 # ignores ctrl-d which closes terminal
 setopt ignoreeof
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+fpath=(~/.grok/completions/zsh $fpath)
+autoload -Uz compinit && compinit -C
+# <<< grok installer <<<
