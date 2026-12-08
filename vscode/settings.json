@@ -1,6 +1,6 @@
 {
   "claudeCode.claudeProcessWrapper": "/Users/brosario/.local/share/shopify-claude/process-wrapper",
-  "workbench.colorTheme": "Visual Studio Light",
+  "workbench.colorTheme": "Light 2026",
   "workbench.statusBar.visible": false,
   "workbench.editor.enablePreview": false,
   "workbench.editor.editorActionsLocation": "hidden",
@@ -28,5 +28,36 @@
   "explorer.confirmDragAndDrop": false,
   "explorer.confirmDelete": false,
   "git.openRepositoryInParentFolders": "always",
-  "vim.useSystemClipboard": false
+  "vim.useSystemClipboard": false,
+  "editor.tokenColorCustomizations": {
+    "[Light 2026]": {
+      "textMateRules": [
+          {"scope": ["brackethighlighter.angle", "brackethighlighter.curly", "brackethighlighter.quote", "brackethighlighter.round", "brackethighlighter.square", "brackethighlighter.tag", "brackethighlighter.unmatched", "constant", "constant.character", "constant.character.character-class.regexp", "constant.character.escape", "constant.character.set.regexp", "constant.other.character-class.regexp", "constant.other.character-class.set.regexp", "constant.other.option", "constant.other.placeholder", "constant.other.reference.link", "entity", "entity.name", "entity.name.class", "entity.name.constant", "entity.name.function", "entity.name.namespace", "entity.name.operator", "entity.name.operator.custom-literal", "entity.name.scope-resolution", "entity.name.type", "entity.name.variable", "entity.other.attribute", "entity.other.inherited-class", "keyword.operator.negation.regexp", "keyword.operator.or.regexp", "markup.ignored", "markup.quote", "markup.untracked", "message.error", "meta.block", "meta.definition.variable", "meta.definition.variable.name", "meta.export.default", "meta.jsx.children", "meta.module-reference", "meta.object-literal.key", "meta.object.member", "meta.output", "meta.property-name", "meta.tag.attributes", "meta.type.cast.expr", "meta.type.new.expr", "punctuation.character.set.begin.regexp", "punctuation.character.set.end.regexp", "punctuation.definition.changed", "punctuation.definition.character-class.regexp", "punctuation.definition.comment", "punctuation.definition.deleted", "punctuation.definition.group.assertion.regexp", "punctuation.definition.group.regexp", "punctuation.definition.inserted", "punctuation.separator.namespace.ruby", "source.cpp keyword.operator.delete", "source.powershell variable.other.member", "source.regexp", "string punctuation.section.embedded source", "string variable", "string.regexp source.ruby.embedded", "support", "support.class", "support.class.component", "support.constant", "support.constant.dom", "support.constant.handlebars", "support.constant.json", "support.constant.math", "support.function", "support.other.parenthesis.regexp", "support.type", "support.variable", "variable", "variable.other", "variable.other.constant", "variable.parameter.function"], "settings": {"foreground": "#000000"}},
+          {"scope": ["carriage-return", "markup.heading entity.name", "meta.diff.range", "meta.separator", "string.regexp constant.character.escape"], "settings": {"fontStyle": "", "foreground": "#000000"}},
+          {"scope": "comment", "settings": {"foreground": "#008000"}},
+          {"scope": ["entity.name.tag", "markup.inline.raw"], "settings": {"foreground": "#800000"}},
+          {"scope": ["invalid.broken", "invalid.deprecated", "invalid.illegal", "invalid.unimplemented"], "settings": {"fontStyle": "", "foreground": "#cd3131"}},
+          {"scope": ["keyword", "keyword.control", "keyword.control.anchor.regexp", "keyword.other.directive.using", "keyword.other.operator", "keyword.other.using", "punctuation.section.embedded", "source.cpp keyword.operator.new", "storage", "storage.modifier.import", "storage.modifier.package", "storage.type", "storage.type.annotation.groovy", "storage.type.annotation.java", "storage.type.boolean.go", "storage.type.byte.go", "storage.type.cs", "storage.type.error.go", "storage.type.generic.cs", "storage.type.generic.groovy", "storage.type.generic.java", "storage.type.groovy", "storage.type.java", "storage.type.modifier.cs", "storage.type.numeric.go", "storage.type.object.array.groovy", "storage.type.object.array.java", "storage.type.parameters.groovy", "storage.type.primitive.array.groovy", "storage.type.primitive.array.java", "storage.type.primitive.groovy", "storage.type.primitive.java", "storage.type.rune.go", "storage.type.string.go", "storage.type.token.java", "storage.type.uintptr.go", "storage.type.variable.cs", "variable.language"], "settings": {"foreground": "#0000ff"}},
+          {"scope": "markup.bold", "settings": {"fontStyle": "bold", "foreground": "#000080"}},
+          {"scope": ["markup.changed", "punctuation.definition.list.begin.markdown", "support.type.property-name.json"], "settings": {"foreground": "#0451a5"}},
+          {"scope": ["markup.deleted", "string", "string.comment", "string.other.link"], "settings": {"foreground": "#a31515"}},
+          {"scope": "markup.heading", "settings": {"fontStyle": "bold", "foreground": "#800000"}},
+          {"scope": ["markup.inserted", "variable.other.enummember"], "settings": {"foreground": "#098658"}},
+          {"scope": "markup.italic", "settings": {"fontStyle": "italic", "foreground": "#800080"}},
+          {"scope": ["meta.diff.header", "meta.diff.header.from-file", "meta.diff.header.to-file"], "settings": {"foreground": "#000080"}},
+          {"scope": "meta.embedded.expression", "settings": {"foreground": "#000000ff"}},
+          {"scope": ["string.regexp", "string.regexp string.regexp.arbitrary-repitition", "string.regexp.character-class"], "settings": {"foreground": "#811f3f"}}
+        ]
+    }
+  },
+  "editor.semanticTokenColorCustomizations": {
+    "[Light 2026]": {
+      "enabled": true,
+      "rules": {
+        "newOperator": "#0000ff",
+        "customLiteral": "#000000"
+      }
+    }
+  },
+  "editor.minimap.enabled": false
 }
