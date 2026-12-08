@@ -1,0 +1,32 @@
+{
+  "claudeCode.claudeProcessWrapper": "/Users/brosario/.local/share/shopify-claude/process-wrapper",
+  "workbench.colorTheme": "Visual Studio Light",
+  "workbench.statusBar.visible": false,
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.editorActionsLocation": "hidden",
+  "terminal.integrated.fontSize": 14,
+  "chat.editor.fontSize": 0,
+  "editor.fontSize": 14,
+  "editor.wordWrap": "on",
+  "editor.lineNumbers": "relative",
+  "editor.stickyScroll.enabled": false,
+  "editor.detectIndentation": false,
+  "editor.tabSize": 2,
+  "[plaintext]": {
+    "editor.quickSuggestions": {
+      "other": false,
+      "comments": false,
+      "strings": false
+    }
+  },
+  "rest-client.previewOption": "body",
+  "rest-client.showResponseInDifferentTab": true,
+  "rest-client.previewResponseInUntitledDocument": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.configPath": "~/.prettierrc",
+  "graphql-config.load.filePath": "../.dotfiles/.graphqlrc",
+  "explorer.confirmDragAndDrop": false,
+  "explorer.confirmDelete": false,
+  "git.openRepositoryInParentFolders": "always",
+  "vim.useSystemClipboard": false
+}
